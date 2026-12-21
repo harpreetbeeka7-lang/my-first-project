@@ -12,42 +12,74 @@ body {
     padding: 30px;
 }
 
-h1 {
-    color: #2563eb;
-    margin-bottom: 15px;
+header {
+    background: #2563eb;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    margin-bottom: 30px;
 }
 
 h2 {
-    margin-top: 25px;
     margin-bottom: 15px;
 }
 
-p {
-    color: #64748b;
-    margin-bottom: 20px;
+.subjects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
 }
 
-ul {
+.card {
     background: white;
-    padding: 25px 45px;
+    padding: 25px;
     border-radius: 12px;
-    max-width: 350px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
 }
 
 li {
-    padding: 8px;
-}
-
-button {
-    background: #2563eb;
-    color: white;
-    border: none;
-    padding: 12px 22px;
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
     border-radius: 8px;
-    cursor: pointer;
-    margin-top: 20px;
+    list-style-position: inside;
 }
 
-button:hover {
-    background: #1d4ed8;
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
 }
