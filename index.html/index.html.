@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>StudySpace</h1>
+        <p>Your personal learning dashboard</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Welcome, Student! 👋</h2>
+            <p>Make today count. Keep learning!</p>
+        </section>
+
+        <section>
+            <h2>My Subjects</h2>
+
+            <div class="subjects">
+                <div class="card">
+                    <h3>Mathematics</h3>
+                    <p>12 Chapters</p>
+                </div>
+
+                <div class="card">
+                    <h3>Science</h3>
+                    <p>10 Chapters</p>
+                </div>
+
+                <div class="card">
+                    <h3>English</h3>
+                    <p>8 Chapters</p>
+                </div>
+
+                <div class="card">
+                    <h3>Computer</h3>
+                    <p>9 Chapters</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Today's Goals</h2>
+            <ul>
+                <li>Complete one chapter</li>
+                <li>Revise previous topics</li>
+                <li>Practice questions</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Study Reminder</h2>
+            <p>Consistency is the key to success!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>StudySpace © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
