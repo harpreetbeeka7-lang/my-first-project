@@ -1,0 +1,2 @@
+altert("welcome to my study App!")
+console.log("my first JavaScript program");
